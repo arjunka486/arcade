@@ -1,0 +1,6 @@
+{
+  "name": "Arcade Vault",
+  "description": "A single-file HTML5 arcade collection featuring Space Shooter, Reflex Grid, and Endless Runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
